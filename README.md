@@ -1,15 +1,42 @@
-Hi there! 👋
-I'm Joel, a passionate 3rd-year Computer Science Engineering student at VIT Chennai. I have a keen interest in web development and consider myself a MERN Full Stack Developer. Over the course of my academic journey, I've had the pleasure of working on numerous exciting projects, showcasing my skills and creativity.
+# Hey, I'm Joel! 👋
 
-🔭 I'm currently working on honing my skills in AI and Natural Language Processing (NLP). Exploring the realms of artificial intelligence fascinates me, and I'm eager to apply these concepts to real-world projects.
+**Data Engineer | Cloud Data Platforms | AI & GenAI Enthusiast**
 
-🌱 Learning is a continuous journey, and right now, I'm diving deep into the fascinating world of AI and NLP. The possibilities seem endless, and I'm excited to see where this knowledge will take me.
+I'm a Computer Science graduate from **VIT Chennai**, currently working as a **Data Engineer at Deloitte India**.
 
-👯 I'm open to collaboration on innovative projects. If you have any exciting ideas or if you're looking for a teammate to bring your vision to life, feel free to reach out!
+I enjoy building scalable data solutions, working with large datasets, and exploring how modern data engineering and AI technologies can solve real-world problems.
 
-💬 Ask me about anything related to web development, MERN stack, or my experiences as a student at VIT Chennai. I'm always up for a good tech chat!
+### 🚀 What I'm Working With
 
-📫 You can reach me via email at joelabrahamkoshy@gmail.com or connect with me on LinkedIn at linkedin.com/in/joekak07.
+- **Languages:** Python, SQL
+- **Big Data:** PySpark, Apache Spark
+- **Data Platforms:** Databricks
+- **Cloud:** Microsoft Azure, Google Cloud Platform
+- **Data Engineering:** ETL/ELT pipelines, data transformation, data modelling, data quality
+- **AI & GenAI:** RAG, LLM integrations, AI-ready data architectures
+- **Other Technologies:** Git, Docker, PostgreSQL
 
+### 🌱 Currently Exploring
 
-Feel free to explore my GitHub repositories to see some of the projects I've been working on. Looking forward to connecting with fellow developers and enthusiasts! 🚀✨
+- Building scalable batch and streaming data pipelines.
+- Advanced Apache Spark and Databricks concepts.
+- Cloud data architectures and distributed computing.
+- Retrieval-Augmented Generation (RAG) and LLM-powered applications.
+- Bringing together data engineering and AI to build intelligent applications.
+
+### 🎯 A Little More About Me
+
+- 💻 Passionate about data engineering and building things that solve practical problems.
+- 🧠 Always curious about emerging technologies and how they fit into real-world systems.
+- 🤝 Open to collaborating on interesting data engineering, cloud, and AI projects.
+- 📚 Believe in continuous learning and getting better through hands-on building.
+
+### 📫 Let's Connect
+
+- **Email:** [joelabrahamkoshy@gmail.com](mailto:joelabrahamkoshy@gmail.com)
+- **LinkedIn:** [linkedin.com/in/joekak07](https://linkedin.com/in/joekak07)
+
+---
+
+Feel free to explore my repositories and projects. Always happy to connect with fellow developers, engineers, and tech enthusiasts!
+
